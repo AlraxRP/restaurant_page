@@ -1,4 +1,5 @@
 export let aboutDiv = document.createElement("div");
+aboutDiv.className = "aboutDiv";
 
 
 import shopOwner from "./shopOwner.png";
@@ -6,6 +7,7 @@ import location from "./locationMap.jpeg";
 
 let aboutHeadline = document.createElement("h1");
 aboutHeadline.textContent = "About us";
+aboutHeadline.className = "headlineTab";
 
 let historyDiv = document.createElement("div");
 historyDiv.className = "historyDiv"
