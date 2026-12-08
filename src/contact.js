@@ -1,14 +1,18 @@
 export let contactDiv = document.createElement("div");
+contactDiv.className ="contactDiv";
 
 import contactA from "./shopOwner.png";
 import contactB from "./contact-img.jpeg";
 
 let contactHeadline = document.createElement("h1");
 contactHeadline.textContent = "Contact";
+contactHeadline.className = "contactHeadline";
 
 let contactsContainer = document.createElement("div");
+contactsContainer.className = "contactsContainer";
 
 let contactCard = document.createElement("div");
+contactCard.className = "contactCard";
 
 let contactPic = document.createElement("img");
 contactPic.src = contactA;
