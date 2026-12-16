@@ -1,0 +1,26 @@
+{
+  "name": "restaurant_page",
+  "version": "1.0.0",
+  "description": "The objective of this project is to build a restaurant homepage using JavaScript to genereate the content.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlraxRP/restaurant_page.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AlraxRP/restaurant_page/issues"
+  },
+  "homepage": "https://github.com/AlraxRP/restaurant_page#readme",
+  "devDependencies": {
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.0"
+  }
+}
