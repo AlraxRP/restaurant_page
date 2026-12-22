@@ -33,7 +33,7 @@ function populateItems()
     return itemsContainer;
 }
 
-export function renderContent()
+export function renderContentHome()
 {
     const container = document.createElement("div");
     container.className = "contentContainer";
