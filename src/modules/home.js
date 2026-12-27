@@ -1,4 +1,4 @@
-import heroImgSrc from "../imgs/heroImg.jpg";
+import heroImgSrc from "../imgs/bunny.jpeg";
 
 function populateItems()
 {
@@ -6,9 +6,9 @@ function populateItems()
     itemsContainer.className = "itemsContainer";
 
     const productList = [
-        {name: "Product 1", srcImg: ""},
-        {name: "Product 2", srcImg: ""},
-        {name: "Product 3", srcImg: ""}
+        {name: "Product 1", srcImg: heroImgSrc},
+        {name: "Product 2", srcImg: heroImgSrc},
+        {name: "Product 3", srcImg: heroImgSrc}
     ];
 
     productList.forEach(item => {
@@ -45,7 +45,7 @@ export function renderContentHome()
     heroMessage.textContent = "Satisfy your hunger."
 
     const heroImg = document.createElement("img");
-    heroImg.src = "";
+    heroImg.src = heroImgSrc;
 
 
     const popularItemsContainer = document.createElement("div");
