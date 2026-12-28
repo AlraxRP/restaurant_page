@@ -204,3 +204,76 @@ footer a
     font-size: 1.8em;
 
 }
+
+.contentContainerMenu
+{
+    display: flex;
+    column-gap: 20px;
+
+    padding: 20px 20px;
+}
+
+.contentContainerMenu .sideBarContainer
+{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+
+    width: 20%;
+
+    border-right: 1px solid black;
+}
+
+.sideBarContainer ul
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+
+
+    list-style: none;
+}
+
+.sideBarContainer button
+{
+    font-size: 1.4em;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+
+    padding: 18px 8px;
+
+    transition-duration: 0.2s;
+}
+
+.sideBarContainer button:hover
+{
+    background-color: #FFB6BE;
+}
+
+.contentContainerMenu .productsContainer
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+
+    padding: 10px 0;
+}
+
+.productsContainer .productCard
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.productsContainer .titleCard
+{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.productsContainer .infoCard
+{
+    font-size: 1.1em;
+}
