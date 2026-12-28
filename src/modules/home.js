@@ -1,4 +1,7 @@
-import heroImgSrc from "../imgs/bunny.jpeg";
+import heroImgSrc from "../imgs/heroImg.jpg";
+import americanoImgSrc from "../imgs/americano.jpg";
+import coldBrewImgSrc from "../imgs/coldBrew.jpg";
+import chocolateDOnutImgSrc from "../imgs/donutChocolate.jpg";
 
 function populateItems()
 {
@@ -6,9 +9,9 @@ function populateItems()
     itemsContainer.className = "itemsContainer";
 
     const productList = [
-        {name: "Product 1", srcImg: heroImgSrc},
-        {name: "Product 2", srcImg: heroImgSrc},
-        {name: "Product 3", srcImg: heroImgSrc}
+        {name: "Chocolate donut", srcImg: chocolateDOnutImgSrc},
+        {name: "Cold brew", srcImg: coldBrewImgSrc},
+        {name: "Americano", srcImg: americanoImgSrc}
     ];
 
     productList.forEach(item => {

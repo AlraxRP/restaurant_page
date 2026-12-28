@@ -1,13 +1,13 @@
-import birdImg from "../imgs/bird.jpg";
-import bunnyImg from "../imgs/bunny.jpeg";
-import catImg from "../imgs/cat.jpg";
+import contactCV from "../imgs/contactCV.jpg";
+import contactLR from "../imgs/contactLR.jpg";
+import contactSM from "../imgs/contactSM.jpg";
 
 export function renderContentContact()
 {
     const contacts = [
-        {name: "Leon Redfield", phone: "123456", email: "leonRedfield@mail.com", srcImg: birdImg},
-        {name: "Chris Valentine", phone: "847393", email: "ChrisVal@mail.com", srcImg: bunnyImg},
-        {name: "Sherry Muller", phone: "947234", email: "SherryM21@mail.com", srcImg: catImg},
+        {name: "Leon Redfield", phone: "123456", email: "leonRedfield@mail.com", srcImg: contactLR},
+        {name: "Chris Valentine", phone: "847393", email: "ChrisVal@mail.com", srcImg: contactCV},
+        {name: "Sherry Muller", phone: "947234", email: "SherryM21@mail.com", srcImg: contactSM},
     ];
 
     const container = document.createElement("div");

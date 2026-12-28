@@ -59,19 +59,19 @@ footer
     align-items: center;
     padding: 20px 40px;
 
-    background-color: #FF7A18;
+    background-color: #954a14;
 }
 
 footer p,a
 {
     font-size: 1.2em;
     font-weight: bold;
+    color: #FFF0E6;
 }
 
 footer a
 {
     text-decoration: none;
-    color: black;
 }
 
 
@@ -102,9 +102,9 @@ footer a
 .heroContainer img
 {
     height: auto;
-    width: 300px;
+    width: 200px;
 
-    border-radius: 50%;
+    border-radius: 20%;
 }
 
 .popularContainer
@@ -137,6 +137,8 @@ footer a
     display: flex;
     flex-direction: column;
     row-gap: 10px;
+
+    width: 33%;
 
     padding: 10px;
 
