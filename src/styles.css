@@ -1,3 +1,19 @@
+@font-face {
+    font-family: "Eduvicwanthand";
+    src:
+        url(./webfontkit/eduvicwanthand-variablefont_wght-webfont.woff) format("woff"),
+        url(./webfontkit/eduvicwanthand-variablefont_wght-webfont.woff2) format("woff2");
+    font-style: normal;       
+}
+
+@font-face {
+    font-family: "Manrope";
+    src:
+        url(./webfontkit/manrope-variablefont_wght-webfont.woff) format("woff"),
+        url(./webfontkit/manrope-variablefont_wght-webfont.woff2) format("woff"2);
+    font-style: normal;
+}
+
 *
 {
     margin: 0;
@@ -28,12 +44,18 @@ header nav
     gap: 60px;
 }
 
+header h1
+{
+    font-family: "Eduvicwanthand", Times, serif;
+}
+
 nav button
 {
     padding: 8px 18px;
     background-color: transparent;
     border: none;
 
+    font-family: "Manrope", Times, serif;
     font-size: 1.5em;
     font-weight: bold;
 
@@ -67,6 +89,8 @@ footer p,a
     font-size: 1.2em;
     font-weight: bold;
     color: #FFF0E6;
+
+    font-family: "Manrope", Times, serif;
 }
 
 footer a
@@ -80,6 +104,8 @@ footer a
     display: flex;
     flex-direction: column;
     row-gap: 20px;
+
+    font-family: "Manrope", Times, serif;
 }
 
 .heroContainer
@@ -170,6 +196,8 @@ footer a
 
     padding-top: 40px;
     padding-bottom: 40px;
+
+    font-family: "Manrope", Times, serif;
 }
 
 .contactCard
@@ -213,6 +241,8 @@ footer a
     column-gap: 20px;
 
     padding: 20px 20px;
+
+    font-family: "Manrope", Times, serif;
 }
 
 .contentContainerMenu .sideBarContainer
@@ -242,6 +272,8 @@ footer a
     font-weight: bold;
     background-color: transparent;
     border: none;
+
+    font-family: "Manrope", Times, serif;
 
     padding: 18px 8px;
 
